@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Secrets et réglages locaux : ne jamais pousser
+.claude/settings.local.json
